@@ -1,4 +1,4 @@
-Below are helpful aliases that come out of the box with your Dev3 VM. You can run these from anywhere on your Dev2 VM.
+Below are helpful aliases that come out of the box with your Dev3 VM. You can run these from anywhere on your Dev3 VM.
 
 # General
 
