@@ -66,6 +66,6 @@ See the [Drupal Site Management](https://github.com/ejanus/dev3/wiki/Drupal-Site
 
 ## Dev3 Links
 
-* [Dev3 VM](https://drive.google.com/open?id=0By5M2IDLCaE7b2ItTnRVN2lNclU)
+* [Dev3 VM](https://drive.google.com/folderview?id=0By5M2IDLCaE7b2ItTnRVN2lNclU&usp=sharing)
 * [Site management scripts](https://github.com/ejanus/dev3-scripts)
 * [Default vhost files](https://github.com/ejanus/dev3-vhost-defaults)
