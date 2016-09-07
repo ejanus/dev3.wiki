@@ -18,8 +18,16 @@ Below are helpful aliases that come out of the box with your Dev3 VM. You can ru
 `fix-drush`
 * Search for files containing a search string  
 `lookfor yoursearchstring`
+* Search for files containing a search string and show matching first 3 lines
+`lookfor-show yoursearchstring`
 * Get the size of a folder  
-`fsize thefolder` 
+`fsize thefolder`
+* Show all SSH aliases
+`ssh-aliases`
+* Sync the system time if you have been in suspended state for a while
+`time-sync`
+* Generate a MySQL Database password for use
+`mysql-pass`
 
 # Site Management
 
@@ -31,6 +39,12 @@ Below are helpful aliases that come out of the box with your Dev3 VM. You can ru
 `fixp-projectname`  
 * Drush  
 `drush help`
+* List all enabled modules
+`drush-enabled`
+* List all disabled modules
+`drush-disabled`
+* Generate a new pass using your Drupal installation salt
+`drupal-pass`
 
 # Drupal 
 
