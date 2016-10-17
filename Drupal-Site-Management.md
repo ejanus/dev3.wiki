@@ -58,9 +58,9 @@ If you are brining down a site to work on or you setup a site manually:
 
 # Remove your site from the system
 
-If you would like to clean up space or remove all everything for a site simply run:
+If you would like to clean up space or remove every trace of a site simply run:
 
-`rm-site --project_name=sitefoldername`
+`rm-site --project_name=projectfoldername`
 
 # Access Your Sites:
 As a reminder, the default VM settings for Dev3 include port forwarding HTTP requests to your Dev3 VM if port 8181 is specified so you will need to access your project as such:  
