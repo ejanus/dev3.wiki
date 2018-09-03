@@ -52,7 +52,7 @@ Done!
 
 If you are brining down a site to work on or you setup a site manually:
 
-1. Add the site to /var/www/html/
+1. Add the site to /var/www/
 2. run `prep-site --project_name=sitefoldername` to add hosts, vhosts, aliases and other for your site.
 3. Follow steps 5 onward from _Drupal 7 - Minimum Installation_ section above.
 
