@@ -2,7 +2,7 @@ Below are helpful aliases that come out of the box with your Dev3 VM. You can ru
 
 # General
 
-* goto your sites folder (/var/www/html) and list it's contents  
+* goto your sites folder (/var/www) and list it's contents  
 `sites`
 * goto sites available folder (/etc/apache2/sites-available) and list it's contents  
 `sites-av`
