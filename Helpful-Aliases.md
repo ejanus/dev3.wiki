@@ -48,10 +48,9 @@ Below are helpful aliases that come out of the box with your Dev3 VM. You can ru
 
 # Drupal 
 
-* Make a new site  
-`make-site --help`**
-* Get an existing site setup on Dev3
-`prep-site --help`**
+* `make-site --help`** - Make a new site  
+* `prep-site --help`** - Get an existing site setup on Dev3
+* `rm-site --help` - Remove all traces of an existing site (vhost, logs, alias, backups, etc)
 
 _See Legend for notes on using the make-site and prep-site commands_
 
